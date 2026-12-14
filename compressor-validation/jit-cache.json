@@ -1,0 +1,10 @@
+{
+  "mojo": {
+    "new_entries_during_warmup": 11,
+    "new_entries_during_profiling": 0
+  },
+  "vllm": {
+    "new_entries_during_warmup": 4,
+    "new_entries_during_profiling": 0
+  }
+}
