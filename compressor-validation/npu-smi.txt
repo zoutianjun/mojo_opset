@@ -1,0 +1,3 @@
+npu-smi 26.2.rc1
+Chip: Ascend 910B3
+Health: OK
