@@ -1,0 +1,30 @@
+{
+  "mojo": {
+    "new_entries_during_warmup": [
+      "6622BO7VPJ22FMK4YWL2WSKI6KCT52UFF4HQPDSV2G362AI4WGTA/__grp___pool_kernel.json",
+      "6XX7F5JGQS5LCZOHRT33YU5Z5Q3OM26SW7QM5EMABJZAMUMV4BXA/__grp___cache_update_kernel.json",
+      "AJLOACT7DXZGXYEXENGZDWQA6EJV7U4FBIHDE2KI2YZQUPAOG5DQ/__grp___pool_kernel.json",
+      "BCFD7OTFUHJECT77UPY5U2SKZ27ZZBGIX5E3C5L6M45RL2TBDNWA/__grp___cache_update_kernel.json",
+      "CFNL6UUYCQAA3MARKAVU7MJZPKM4FUE7BQEQ6OE25WF7L6D6IAFQ/__grp___cache_update_kernel.json",
+      "FRCPMBWP5E65IPRAKVK2GVZSBNFB7V6VFXJCDZZJQABDVU7CM54Q/__grp___pool_kernel.json",
+      "GKSPKAEELZPCTLP6QAMNKUMNE7DVPAFSG4SA44PBUFO5EBNNSEKQ/__grp___pool_kernel.json",
+      "GX5LIIJWNNKHAGW7RF2U2HMGPNMFJ34I7TMO2IT2MY4ZNNEE3WPA/__grp___cache_update_kernel.json",
+      "KRC5D37B3ONGDV3R5MNX7MAJG63BQNW2XWGVX5RCOELOCARVJ2PQ/__grp___pool_kernel.json",
+      "SGAHT6QPCDCELZHQLI6XYAMN762DYLTJT4SUX2MLPA6MQLYYCLQQ/__grp___cache_update_kernel.json",
+      "TOITRSKD7XCAZO45JEIESKB7NDD3HHLZFZDU7IL24ARFQT2NKMBA/__grp___pool_kernel.json",
+      "TSS65EJEOAN55F3WIMPHUZQK2PI2S2WIXNKJ4TVS23M2J6F4UQLA/__grp___pool_kernel.json",
+      "VAPWKM2OIJVKXOAGZUYYCH73XZ6DTCXDHDBG3TXJI47GKPB4XJOA/__grp___cache_update_kernel.json",
+      "W32MDWBTA52NVHM5IZVWZH6XHV2MGCL5LNQHTBCNLMXA2RDQWFOQ/__grp___cache_update_kernel.json"
+    ],
+    "new_entries_during_profiling": []
+  },
+  "vllm": {
+    "new_entries_during_warmup": [
+      "2GBUQL4CH7S4ZMRQLVQDYH5JOQ6FCSBPBHF2LXN67VEXW3KDMIAA/__grp___pool_kernel.json",
+      "UICGWTTO3NXFL6QBZFX2IFKON75466VAQOB2HBYASMJZYSM2MNRA/__grp___pool_kernel.json",
+      "VTOG3UDVZAAF2JH72FGBAAJDYE5C47TXZDXNO43G7HE2OCW6FPEQ/__grp___cache_update_kernel.json",
+      "YNULZQ2LKZNQ4CFI47CPH3VH2LKC3QKBGDDMLYZ6C7NWIAGYNB6Q/__grp___cache_update_kernel.json"
+    ],
+    "new_entries_during_profiling": []
+  }
+}

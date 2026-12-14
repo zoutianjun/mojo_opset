@@ -1,3 +1,0 @@
-mojo_native_asc_library(mojo_a2_fa_bwd kernel.asc)
-mojo_native_operator(fa_bwd mojo_a2_fa_bwd)
-target_link_libraries(_native PRIVATE tiling_api platform)

@@ -1,0 +1,3 @@
+Warmed single-card msprof replay, including child processes.
+execve or execveat records: 56
+ccec invocations: 0

@@ -1,5 +1,0 @@
-if(NOT TARGET mojo_a2_swiglu_fwd)
-    add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../swiglu_fwd" "${CMAKE_CURRENT_BINARY_DIR}/swiglu_fwd")
-endif()
-mojo_native_asc_library(mojo_a2_swiglu_bwd kernel.asc)
-mojo_native_operator(swiglu_bwd mojo_a2_swiglu_bwd)

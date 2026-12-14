@@ -1,3 +1,0 @@
-mojo_native_asc_library(mojo_a2_group_gemm_bwd kernel.asc DEFINITIONS MOJO_GROUP_WEIGHT_NZ=0)
-mojo_native_operator(group_gemm_bwd mojo_a2_group_gemm_bwd)
-target_link_libraries(_native PRIVATE tiling_api platform)

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="2" time="10.359"><testcase classname="tests.performance.functions.test_compressor_from_projected" name="test_compressor_from_projected[8x8-decode]" time="6.518" /><testcase classname="tests.performance.functions.test_compressor_from_projected" name="test_compressor_from_projected[32x16-decode]" time="3.827" /></testsuite></testsuites>

@@ -1,3 +1,0 @@
-mlu.generic:
-  group_rms_norm_infer: triton
-  layer_norm_infer: triton

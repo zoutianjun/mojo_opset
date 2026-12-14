@@ -1,5 +1,0 @@
-if(TARGET mojo_a2_swiglu_fwd)
-    return()
-endif()
-mojo_native_asc_library(mojo_a2_swiglu_fwd kernel.asc)
-mojo_native_operator(swiglu_fwd mojo_a2_swiglu_fwd)

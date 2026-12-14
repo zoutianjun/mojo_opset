@@ -1,2 +1,0 @@
-mojo_native_asc_library(mojo_a2_rope_bwd kernel.asc)
-mojo_native_operator(rope_bwd mojo_a2_rope_bwd)

@@ -1,0 +1,2 @@
+Ascend 950PR (Ascend950PR_9579), 56 vector cores, 28 cube cores, 128 MiB L2
+Linux x86_64, Python 3.12, CANN 9.2.2, PyTorch 2.10.0, torch-npu 2.10.0.post7, Triton-Ascend 3.6.0
